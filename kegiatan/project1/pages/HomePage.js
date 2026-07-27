@@ -9,7 +9,8 @@ return `
 ${navbar}
 <main>
 <h1>Selamat Datang di Website Sekolah</h1>
-<p>Ini adalah halaman utama (Home) dari website sekolah kami.</p>
+<p>Ini adalah halaman utama dari website sekolah kami.</p>
+<p>agar anak anda menjadi anak yang membanggakan</p>
 </main>
 ${footer}
 `;

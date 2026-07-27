@@ -9,8 +9,8 @@ return `
 ${navbar}
 <main>
 <h1>Tentang Sekolah</h1>
-<p>SMK YADIKA Soreang berdiri sejak tahun 1990, berkomitmen
-mencetak generasi yang cerdas dan berkarakter.</p>
+<p>SMK YADIKA Soreang berdiri sejak 500 < m , berkomitmen
+mencetak generasi yang cerdas dan berkarakter, agar menjadi indonesia emas.</p>
 </main>
 ${footer}
 `;
