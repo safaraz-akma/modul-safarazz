@@ -1,5 +1,5 @@
 function salam() {
-    console.log("Selamat Datang");
+    document.write("Selamat Datang");
 }
 
 salam();
