@@ -3,8 +3,8 @@ import { Navbar } from "../components/Navbar.js";
 import { Footer } from "../components/Footer.js";
 export class HomePage extends Component {
 render() {
-const navbar = new Navbar({ activePage: "home" }).render();
-const footer = new Footer().render();
+const navbar = new Navbar({ activePage: "home", sekolah: this.props.sekolah}).render();
+const footer = new Footer({ sekolah: this.props.sekolah}).render();
 return `
 ${navbar}
 <main>

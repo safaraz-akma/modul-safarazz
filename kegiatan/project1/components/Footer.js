@@ -6,7 +6,7 @@ export class Footer extends Component {
     return `
         <hr/>
         <footer>
-        <small>&copy; ${tahun} SMK YADIKA Soreang — Semua hak dilindungi. </small>
+        <small>&copy; ${tahun} ${this.props.sekolah} — Semua hak dilindungi. </small>
         </footer>
     `;
   }

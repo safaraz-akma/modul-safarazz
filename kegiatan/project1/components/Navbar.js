@@ -7,7 +7,7 @@ export class Navbar extends Component {
     };
     return `
         <nav>
-        <h2>SMK Negeri Harapan Bangsa</h2>
+        <h2>${this.props.sekolah}</h2>
         <a class="${linkClass("home")}" href="#/home">Home</a> |
         <a class="${linkClass("about")}" href="#/about">About</a> |
         <a class="${linkClass("contact")}" href="#/contact">Contact</a>
