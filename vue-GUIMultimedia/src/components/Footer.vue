@@ -4,7 +4,7 @@ const tahun = new Date().getFullYear()
 <template>
  <hr />
  <footer>
- <small>&copy; {{ tahun }} SMK Yadika Soreang — Onlineshop
-Sekolah</small>
+ <small>&copy; {{ tahun }} R4ZZ 4EVER — Onlineshop
+</small>
  </footer>
 </template>
